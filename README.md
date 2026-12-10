@@ -8,21 +8,32 @@ I build Python APIs and AI prototypes. I’m looking for **Software Development 
 
 [LinkedIn](https://www.linkedin.com/in/selvamanimlse) · [Explore my repositories](https://github.com/Selvamani-8885?tab=repositories)
 
-## Start here
+## Selected projects
 
-### [CivicPulse AI](https://github.com/Selvamani-8885/CivicPulse) · Generative AI and full stack
+### 01 · Ungal Nalam | Bilingual healthcare platform
 
-A prototype for turning civic reports written in Tamil, Tanglish, or English into structured information. The repository combines a React and TypeScript interface with an Express backend and Gemini integration.
+My final-year project explores how people in Tamil Nadu can find care and book appointments in Tamil or English. In development; not a live clinical service.
 
-[Source](https://github.com/Selvamani-8885/CivicPulse) · [Demo walkthrough](https://github.com/Selvamani-8885/CivicPulse/blob/main/docs/demo.md)
+### 02 · Karai EV | EV charging delivery
 
-### [AI Career Navigator](https://github.com/Selvamani-8885/Career-Navigator-AI-W.App) · Career guidance
+A location-based web app for finding EV charging delivery options and placing orders.
 
-A career-readiness project that brings together skill assessment and guidance. This public repository is an earlier version of the project.
+### 03 · BUCK | Personal AI assistant
 
-### Ungal Nalam · In development
+A Tamil-first personal assistant project that explores voice and text interactions for everyday tasks, study, and job search.
 
-My final-year project explores how people in Tamil Nadu can find care and book appointments in Tamil or English. It’s under development, not a live clinical service.
+### 04 · Developer Calculator | Mobile app
+
+A calculator app for developers that brings common programming and scientific calculations into one mobile interface.
+
+### 05 · My Portfolio | Engineering showcase
+
+A personal portfolio in development that brings my projects, technical decisions, and demos together.
+
+## Public code to explore
+
+- **[CivicPulse AI](https://github.com/Selvamani-8885/CivicPulse)** · Multilingual civic-reporting prototype built with React, TypeScript, Express, and Gemini. [Demo walkthrough](https://github.com/Selvamani-8885/CivicPulse/blob/main/docs/demo.md)
+- **[AI Career Navigator](https://github.com/Selvamani-8885/Career-Navigator-AI-W.App)** · Earlier public version of my career-guidance project.
 
 ## Experience
 
