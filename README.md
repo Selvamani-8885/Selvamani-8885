@@ -34,6 +34,10 @@ A personal portfolio in development that brings my projects, technical decisions
 
 A multilingual platform for skill assessment and career guidance in English, Tamil, and Tanglish. [View the earlier public version](https://github.com/Selvamani-8885/Career-Navigator-AI-W.App).
 
+### 07 · Plant Discovery AI System | Agriculture
+
+An agriculture-focused project that explores how AI can help users discover and learn about plants.
+
 ## Public code to explore
 
 - **[CivicPulse AI](https://github.com/Selvamani-8885/CivicPulse)** · Multilingual civic-reporting prototype built with React, TypeScript, Express, and Gemini. [Demo walkthrough](https://github.com/Selvamani-8885/CivicPulse/blob/main/docs/demo.md)
