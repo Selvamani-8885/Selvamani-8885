@@ -30,10 +30,13 @@ A calculator app for developers that brings common programming and scientific ca
 
 A personal portfolio in development that brings my projects, technical decisions, and demos together.
 
+### 06 · AI Career Navigator | Career-readiness platform
+
+A multilingual platform for skill assessment and career guidance in English, Tamil, and Tanglish. [View the earlier public version](https://github.com/Selvamani-8885/Career-Navigator-AI-W.App).
+
 ## Public code to explore
 
 - **[CivicPulse AI](https://github.com/Selvamani-8885/CivicPulse)** · Multilingual civic-reporting prototype built with React, TypeScript, Express, and Gemini. [Demo walkthrough](https://github.com/Selvamani-8885/CivicPulse/blob/main/docs/demo.md)
-- **[AI Career Navigator](https://github.com/Selvamani-8885/Career-Navigator-AI-W.App)** · Earlier public version of my career-guidance project.
 
 ## Experience
 
