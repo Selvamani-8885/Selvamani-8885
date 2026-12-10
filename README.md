@@ -34,9 +34,9 @@ A personal portfolio in development that brings my projects, technical decisions
 
 A multilingual platform for skill assessment and career guidance in English, Tamil, and Tanglish. [View the earlier public version](https://github.com/Selvamani-8885/Career-Navigator-AI-W.App).
 
-### 07 · Plant Discovery AI System | Agriculture
+### 07 · Plant Discovery AI System | Agriculture web application
 
-An agriculture-focused project that explores how AI can help users discover and learn about plants.
+An agriculture-focused web application that explores how AI can help users discover and learn about plants.
 
 ## Public code to explore
 
