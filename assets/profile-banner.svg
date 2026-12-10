@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title description">
+<title id="title">Selvamani M</title>
+<desc id="description">Wide midnight-blue banner with teal and purple accents. Software engineering, Python backend, and applied AI.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111D37"/><stop offset="1" stop-color="#0A1120"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#4EE1BD"/><stop offset="1" stop-color="#9EA0FF"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 H 0 V 28" fill="none" stroke="#C5D2FF" stroke-opacity=".12"/></pattern>
+<clipPath id="frame"><rect x="1" y="1" width="1278" height="318" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1280" height="320" fill="url(#bg)"/>
+<rect x="885" width="395" height="320" fill="url(#grid)"/>
+<path d="M 1230 35 L 1137 90 L 1137 182 L 1027 245 H 950 M 1230 35 V 142 L 1280 170 M 1027 245 L 1098 282 H 1250 M 986 76 H 1062 L 1137 128" fill="none" stroke="url(#edge)" stroke-width="2.5" opacity=".78"/>
+<g fill="#0D182C" stroke="#70E5CA" stroke-width="3"><circle cx="986" cy="76" r="6"/><circle cx="1137" cy="128" r="7"/><circle cx="1027" cy="245" r="7"/><circle cx="1230" cy="35" r="6"/></g>
+<rect x="72" y="57" width="52" height="5" rx="2.5" fill="url(#edge)"/>
+<text x="72" y="108" fill="#8BEAD6" font-family="DejaVu Sans Mono,monospace" font-size="21" letter-spacing="3">B.E. CSE / CLASS OF 2027</text>
+<text x="70" y="194" fill="#F1F5FF" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="82">Selvamani M</text>
+<text x="74" y="253" fill="#CBD7F2" font-family="DejaVu Sans,Arial,sans-serif" font-size="31">Software engineering / Python backend / Applied AI</text>
+<rect y="315" width="1280" height="5" fill="url(#edge)"/>
+</g>
+<rect x="1" y="1" width="1278" height="318" rx="24" fill="none" stroke="#26385C" stroke-width="2"/>
+</svg>
